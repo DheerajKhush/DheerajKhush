@@ -14,7 +14,7 @@
 
 ## About
 
-I build and ship production mobile apps for a living (5 years, currently at HCLTech on global payments products) and build full-stack side projects to keep the whole picture in view: UI, API, data, and release pipeline.
+I build and ship production mobile apps for a living (5 years, currently at HCLTech (Western Union) on global payments products) and build full-stack side projects to keep the whole picture in view: UI, API, data, and release pipeline.
 
 Day to day I work on mobile architecture, payments and wallet tokenization, mobile security, offline-first sync, and reliable releases. I write about mobile system design on Medium, YouTube Shorts and Instagram.
 
@@ -42,12 +42,14 @@ Day to day I work on mobile architecture, payments and wallet tokenization, mobi
 
 | Project | What it is | Stack |
 |---|---|---|
-| [assests-tracker](https://github.com/DheerajKhush/assests-tracker) | npm CLI that tracks project assets. | Node.js, npm |
-| [neo-brutalist-portfolio](https://github.com/DheerajKhush/neo-brutalist-portfolio) | Personal portfolio site in a neo-brutalist design. | Web front end |
-| [SideOut---Game](https://github.com/DheerajKhush/SideOut---Game) | Game project. | See repo |
-| [topup-loan-calculator](https://github.com/DheerajKhush/topup-loan-calculator) | Top-up loan calculator. | Web front end |
-| [IPL_DashBoard_React_SpringBoot](https://github.com/DheerajKhush/IPL_DashBoard_React_SpringBoot) | Full-stack IPL cricket dashboard: React UI over a Spring Boot API. | React, Spring Boot, Java |
-| [Cars24_sdui](https://github.com/DheerajKhush/Cars24_sdui) | Server-driven UI experiment inspired by a car-marketplace app. | Mobile, SDUI |
+| [assests-tracker](https://github.com/DheerajKhush/assests-tracker) | npm CLI (`assets-tracker`) that finds unused images, media and fonts in React, React Native and Expo projects. | Node.js, TypeScript, npm |
+| [neo-brutalist-portfolio](https://github.com/DheerajKhush/neo-brutalist-portfolio) | Expo React Native app that turns a pasted resume into an editable portfolio, using an LLM behind a serverless proxy. | React Native, Expo, Node.js |
+| [SideOut---Game](https://github.com/DheerajKhush/SideOut---Game) | Arcade survival game on a shrinking polygon arena; Colyseus authoritative multiplayer server in progress. | Expo, Skia, Colyseus, TypeScript |
+| [topup-loan-calculator](https://github.com/DheerajKhush/topup-loan-calculator) | Loan top-up calculator comparing existing loans against one top-up loan. [Live demo](https://dheerajkhush.github.io/topup-loan-calculator/). | React, Vite |
+| [IPL_DashBoard_React_SpringBoot](https://github.com/DheerajKhush/IPL_DashBoard_React_SpringBoot) | Full-stack IPL dashboard: Spring Batch CSV import, Spring Boot REST API, React UI. | Java, Spring Boot, React |
+| [hotel-booking-app](https://github.com/DheerajKhush/hotel-booking-app) | REST backend for hotel search, filtering and reviews, with ratings rolled into an overall score. | Java, Spring Boot, PostgreSQL |
+| [Student-App-Springboot-Thymeleaf](https://github.com/DheerajKhush/Student-App-Springboot-Thymeleaf) | Server-rendered admin dashboard with Google OAuth2 and role-based access. | Spring Security, JPA, Thymeleaf |
+| [sdui-react-native](https://github.com/DheerajKhush/sdui-react-native) | SDUI for React Native: take-home assignment on server-driven UI (schema, registry, renderer). | React Native, TypeScript |
 
 ## Full-stack, end to end
 
@@ -60,7 +62,7 @@ Day to day I work on mobile architecture, payments and wallet tokenization, mobi
 
 ## Shipped products
 
-- Published Android apps on Google Play with **<DOWNLOADS_TBD>** lifetime downloads.
+- Published Android apps on Google Play with **200K+ downloads**.
 - Production React Native apps at 1M+ DAU scale at work.
 - Reduced production crash rate by 25% through ANR and performance analysis.
 - Offline-first sync engine built on Realm and WorkManager.
@@ -74,7 +76,7 @@ Day to day I work on mobile architecture, payments and wallet tokenization, mobi
 
 <div align="center">
 
-![Stats](https://github-readme-stats.vercel.app/api?username=DheerajKhush&show_icons=true&theme=transparent&title_color=6C5CE7&icon_color=6C5CE7&text_color=9E9E9E&hide_border=true)
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=DheerajKhush&show_icons=true&theme=transparent&title_color=6C5CE7&icon_color=6C5CE7&text_color=9E9E9E&hide_border=true)
 ![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=DheerajKhush&layout=compact&theme=transparent&title_color=6C5CE7&text_color=9E9E9E&hide_border=true)
 
 ![Streak](https://streak-stats.demolab.com?user=DheerajKhush&theme=transparent&ring=6C5CE7&fire=6C5CE7&currStreakLabel=6C5CE7&hide_border=true)
